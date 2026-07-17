@@ -1,4 +1,4 @@
-package com.kyant.backdrop.catalog.utils
+package com.kyant.backdrop.utils
 
 import androidx.compose.foundation.gestures.awaitEachGesture
 import androidx.compose.foundation.gestures.awaitFirstDown
