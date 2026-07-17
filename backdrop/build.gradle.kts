@@ -44,8 +44,6 @@ dependencies {
 }
 
 mavenPublishing {
-    publishToMavenCentral()
-    signAllPublications()
 
     coordinates("io.github.kyant0", "backdrop", "1.0.6")
 
