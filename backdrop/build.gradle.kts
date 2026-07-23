@@ -47,6 +47,11 @@ mavenPublishing {
 
     coordinates("io.github.kyant0", "backdrop", "1.0.6")
 
+    // Only sign when NOT building on JitPack
+    if (System.getenv("JITPACK") == null) {
+        signAllPublications()
+    }
+
     pom {
         name.set("Backdrop")
         description.set("Jetpack Compose blur and Liquid Glass effects")
