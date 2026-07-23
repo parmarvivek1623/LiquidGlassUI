@@ -53,6 +53,7 @@ mavenPublishing {
     }
 
     pom {
+
         name.set("Backdrop")
         description.set("Jetpack Compose blur and Liquid Glass effects")
         inceptionYear.set("2025")
